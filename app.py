@@ -198,7 +198,7 @@ def main():
         st.subheader("Kaggle Kernel Settings")
         kernel_username = st.text_input(
             "Kaggle kernel username",
-            value=os.getenv("KAGGLE_KERNEL", "kothman72yahoocom/khaledmri-alzheimerclassification"),
+            value=os.getenv("KAGGLE_KERNEL", "kothman72yahoocom/alzheimer-classification"),
             help="Format: username/kernel-slug"
         )
         

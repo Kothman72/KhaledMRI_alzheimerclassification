@@ -85,7 +85,7 @@ chmod 600 ~/.kaggle/kaggle.json
 
 ```bash
 # Try downloading kernel output (this tests your setup)
-kaggle kernels output kothman72yahoocom/khaledmri-alzheimerclassification -p ./test_output
+kaggle kernels output kothman72yahoocom/alzheimer-classification -p ./test_output
 
 # If successful, you should see files downloaded
 dir test_output

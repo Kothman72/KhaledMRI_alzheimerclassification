@@ -136,7 +136,7 @@ Your Computer          Kaggle Servers
 ⚙️ Configuration
 ─────────────────
 📌 Kaggle kernel username
-   kothman72yahoocom/khaledmri-alzheimerclassification
+   kothman72yahoocom/alzheimer-classification
 
 📌 Output directory
    ./kernel_output
@@ -200,7 +200,7 @@ chmod 600 ~/.kaggle/kaggle.json
 
 ### Step 3: Verify
 ```bash
-kaggle kernels output kothman72yahoocom/khaledmri-alzheimerclassification -p ./test
+kaggle kernels output kothman72yahoocom/alzheimer-classification -p ./test
 # Should download successfully
 ```
 

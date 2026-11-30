@@ -50,7 +50,7 @@ chmod 600 ~/.kaggle/kaggle.json
 
 Test your Kaggle CLI:
 ```bash
-kaggle kernels output kothman72yahoocom/khaledmri-alzheimerclassification -p ./test_output
+kaggle kernels output kothman72yahoocom/alzheimer-classification -p ./test_output
 ```
 
 ## Running the App
