@@ -39,17 +39,19 @@ wheels/
 .streamlit/secrets.toml
 .streamlit/cache/
 
+# Environment variables
+.env
+.env.local
+.env*.local
+
 # Kaggle
 .kaggle/
 kaggle.json
+secrets.toml
 
 # Downloaded kernel outputs (optional - remove comment to track)
 kernel_output/
 test_output/
-
-# Environment variables
-.env
-.env.local
 
 # OS
 Thumbs.db

@@ -11,6 +11,10 @@ import subprocess
 import json
 from pathlib import Path
 from datetime import datetime
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
 
 # Configure page
 st.set_page_config(
@@ -194,13 +198,13 @@ def main():
         st.subheader("Kaggle Kernel Settings")
         kernel_username = st.text_input(
             "Kaggle kernel username",
-            value="kothman72yahoocom/khaledmri-alzheimerclassification",
+            value=os.getenv("KAGGLE_KERNEL", "kothman72yahoocom/khaledmri-alzheimerclassification"),
             help="Format: username/kernel-slug"
         )
         
         output_dir = st.text_input(
             "Output directory",
-            value="./kernel_output",
+            value=os.getenv("OUTPUT_DIR", "./kernel_output"),
             help="Where to save downloaded kernel outputs"
         )
         
