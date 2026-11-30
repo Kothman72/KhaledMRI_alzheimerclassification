@@ -33,7 +33,7 @@ KAGGLE_USERNAME=your_username
 KAGGLE_KEY=your_api_key
 STREAMLIT_SERVER_PORT=8503
 STREAMLIT_SERVER_HEADLESS=false
-KAGGLE_KERNEL=kothman72yahoocom/alzheimer-classification
+KAGGLE_KERNEL=Kothman72/alzheimer-mri-classification
 OUTPUT_DIR=./kernel_output
 ```
 
@@ -44,7 +44,7 @@ OUTPUT_DIR=./kernel_output
 ```toml
 kaggle_username = "your_username"
 kaggle_key = "your_api_key"
-kaggle_kernel = "kothman72yahoocom/alzheimer-classification"
+kaggle_kernel = "Kothman72/alzheimer-mri-classification"
 output_dir = "./kernel_output"
 ```
 

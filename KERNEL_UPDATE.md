@@ -8,14 +8,15 @@ Your Kaggle kernel name has been updated throughout the entire project to use th
 
 ## 🔄 What Changed
 
-### Old Kernel Name
+### Previous Kernel Names
 ```
-kothman72yahoocom/khaledmri-alzheimerclassification
+kothman72yahoocom/khaledmri-alzheimerclassification  (WRONG)
+kothman72yahoocom/alzheimer-classification          (WRONG)
 ```
 
-### New Kernel Name ✅
+### Correct Kernel Name ✅
 ```
-kothman72yahoocom/alzheimer-classification
+Kothman72/alzheimer-mri-classification
 ```
 
 ---
@@ -40,7 +41,7 @@ kothman72yahoocom/alzheimer-classification
 Your kernel download command is now:
 
 ```bash
-kaggle kernels output kothman72yahoocom/alzheimer-classification -p /path/to/dest
+kaggle kernels output Kothman72/alzheimer-mri-classification -p /path/to/dest
 ```
 
 ---
@@ -72,7 +73,7 @@ kaggle kernels output kothman72yahoocom/alzheimer-classification -p /path/to/des
    ```
    KAGGLE_USERNAME=your_username
    KAGGLE_KEY=your_api_key
-   KAGGLE_KERNEL=kothman72yahoocom/alzheimer-classification
+   KAGGLE_KERNEL=Kothman72/alzheimer-mri-classification
    ```
 
 2. **Run your app**
@@ -103,8 +104,8 @@ kaggle kernels output kothman72yahoocom/alzheimer-classification -p /path/to/des
 ## 🔗 Reference
 
 **Kaggle Kernel:**
-- Username/Slug: `kothman72yahoocom/alzheimer-classification`
-- API Command: `kaggle kernels output kothman72yahoocom/alzheimer-classification -p /path/to/dest`
+- Username/Slug: `Kothman72/alzheimer-mri-classification`
+- API Command: `kaggle kernels output Kothman72/alzheimer-mri-classification -p /path/to/dest`
 
 **GitHub:**
 - Repository: https://github.com/Kothman72/KhaledMRI_alzheimerclassification

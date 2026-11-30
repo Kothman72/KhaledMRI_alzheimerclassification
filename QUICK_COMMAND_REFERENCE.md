@@ -3,7 +3,7 @@
 ## Your Kaggle Kernel
 
 ```
-kothman72yahoocom/alzheimer-classification
+Kothman72/alzheimer-mri-classification
 ```
 
 ---
@@ -11,7 +11,7 @@ kothman72yahoocom/alzheimer-classification
 ## Download Kernel Output
 
 ```bash
-kaggle kernels output kothman72yahoocom/alzheimer-classification -p ./kernel_output
+kaggle kernels output Kothman72/alzheimer-mri-classification -p ./kernel_output
 ```
 
 ---
@@ -55,7 +55,7 @@ py -3 launch_app.py
 ```
 KAGGLE_USERNAME=your_username
 KAGGLE_KEY=your_api_key
-KAGGLE_KERNEL=kothman72yahoocom/alzheimer-classification
+KAGGLE_KERNEL=Kothman72/alzheimer-mri-classification
 OUTPUT_DIR=./kernel_output
 STREAMLIT_SERVER_PORT=8503
 ```
@@ -64,7 +64,7 @@ STREAMLIT_SERVER_PORT=8503
 ```toml
 KAGGLE_USERNAME = "your_username"
 KAGGLE_KEY = "your_api_key"
-KAGGLE_KERNEL = "kothman72yahoocom/alzheimer-classification"
+KAGGLE_KERNEL = "Kothman72/alzheimer-mri-classification"
 OUTPUT_DIR = "./kernel_output"
 STREAMLIT_SERVER_PORT = 8503
 ```
@@ -75,7 +75,7 @@ STREAMLIT_SERVER_PORT = 8503
 
 ```bash
 # Test Kaggle CLI
-kaggle kernels output kothman72yahoocom/alzheimer-classification -p ./test
+kaggle kernels output Kothman72/alzheimer-mri-classification -p ./test
 
 # If successful, should see files downloaded
 ```
@@ -131,7 +131,7 @@ Linux:      ~/.kaggle/kaggle.json
 | **Kaggle credentials not found** | Ensure `~/.kaggle/kaggle.json` exists |
 | **Import errors** | Run: `pip install -r requirements.txt` |
 | **Port already in use** | Use: `--server.port 8502` |
-| **Kernel not found** | Check kernel name: `kothman72yahoocom/alzheimer-classification` |
+| **Kernel not found** | Check kernel name: `Kothman72/alzheimer-mri-classification` |
 
 ---
 

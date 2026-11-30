@@ -45,7 +45,7 @@ KAGGLE_KEY=your_kaggle_api_key
 STREAMLIT_SERVER_PORT=8503
 STREAMLIT_SERVER_HEADLESS=false
 STREAMLIT_LOGGER_LEVEL=info
-KAGGLE_KERNEL=kothman72yahoocom/alzheimer-classification
+KAGGLE_KERNEL=Kothman72/alzheimer-mri-classification
 OUTPUT_DIR=./kernel_output
 ```
 
@@ -100,7 +100,7 @@ git status  # Should show nothing to commit
 ```toml
 kaggle_username = "your_kaggle_username"
 kaggle_key = "your_actual_kaggle_api_key"
-kaggle_kernel = "kothman72yahoocom/alzheimer-classification"
+kaggle_kernel = "Kothman72/alzheimer-mri-classification"
 output_dir = "./kernel_output"
 ```
 

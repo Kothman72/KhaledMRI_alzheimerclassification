@@ -68,7 +68,7 @@ Edit in app.py sidebar or modify line ~35:
 ```python
 kernel_username = st.text_input(
     "Kaggle kernel username",
-    value="kothman72yahoocom/alzheimer-classification",
+    value="Kothman72/alzheimer-mri-classification",
 )
 ```
 
