@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# Kaggle
+.kaggle/
+kaggle.json
+
+# Downloaded kernel outputs (optional - remove comment to track)
+kernel_output/
+test_output/
+
+# Environment variables
+.env
+.env.local
+
+# OS
+Thumbs.db
+.DS_Store
+*.log
+
+# Project specific
+*.csv
+*.json
+temp/
+scratch/
+
+# Cache and temp
+.cache/
+tmp/
+temp/
+
+# Large files
+*.pkl
+*.pickle
+*.h5
+*.model
