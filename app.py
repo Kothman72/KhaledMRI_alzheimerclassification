@@ -17,8 +17,10 @@ load_dotenv()
 # On Streamlit Community Cloud, credentials come from the app's Secrets settings.
 for _key in ("KAGGLE_USERNAME", "KAGGLE_KEY"):
     try:
-        if _key in st.secrets:
-            os.environ[_key] = st.secrets[_key]
+        for _name in (_key, _key.lower()):
+            if _name in st.secrets:
+                os.environ[_key] = str(st.secrets[_name])
+                break
     except Exception:
         pass
 
@@ -34,6 +36,12 @@ st.set_page_config(
 # Custom CSS for enhanced UI
 st.markdown("""
     <style>
+        /* No sidebar: the app is just upload -> prediction */
+        [data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"],
+        [data-testid="collapsedControl"] {
+            display: none;
+        }
+
         /* Main styling */
         .main {
             padding: 2rem;
